@@ -53,5 +53,19 @@
     <p>© 2025 Christus Publishers</p>
     <a href="#">Back to Top</a>
   </footer>
+  <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.querySelector("form");
+    form.addEventListener("submit", function (event) {
+        const email = document.getElementById("email").value;
+        const confirmEmail = document.getElementById("confirm-email").value;
+
+        if (email !== confirmEmail) {
+            event.preventDefault(); // Stop form submission
+            alert("Email addresses do not match. Please try again.");
+        }
+    });
+});
+</script>
 </body>
 </html>
