@@ -12,6 +12,13 @@ header, nav, section, aside, footer {
   margin: 10px;
 }
 
+
+main {
+  width: 80%; /* Adjust width if needed */
+  margin: 0 auto; /* Centers the section horizontally */
+  text-align: center; /* Centers the text inside */
+}
+
 header {
   background-color: #004c6d;
   color: white;
@@ -40,6 +47,7 @@ nav ul li a {
 nav ul li a:hover {
   color: #007acc;
 }
+
 
 /* Section and Aside Layout */
 section {
@@ -74,9 +82,11 @@ aside .quote {
 }
 
 header h1 {
-  position: absolute;
-  top: 20px; /* Absolute Position */
-  left: 20px;
+  font-size: 2rem; /* Increase font size */
+  padding: 15px; /* Adjust padding */
+  text-align: center; /* Ensure it’s centered */
+  max-width: 90%; /* Prevent overflow */
+  word-wrap: break-word; /* Wrap text */
 }
 
 /* Lists and Table (for Section C) */
@@ -109,4 +119,14 @@ th, td {
 #important-note {
   color: crimson;
   font-weight: bold;
+}
+
+img {
+  float: right;
+  margin-left: 20px;
+}
+
+
+footer {
+  clear: both; /* Prevents floating elements from overlapping */
 }

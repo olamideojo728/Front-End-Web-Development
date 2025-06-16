@@ -55,14 +55,18 @@
   </footer>
   <script>
 document.addEventListener("DOMContentLoaded", function () {
-    const form = document.querySelector("form");
+    const form = document.getElementById("contactForm");
+    const errorMessage = document.getElementById("error-message");
+
     form.addEventListener("submit", function (event) {
         const email = document.getElementById("email").value;
-        const confirmEmail = document.getElementById("confirm-email").value;
+        const confirmEmail = document.getElementById("confirmEmail").value;
 
         if (email !== confirmEmail) {
             event.preventDefault(); // Stop form submission
-            alert("Email addresses do not match. Please try again.");
+            errorMessage.style.display = "block"; // Show error message
+        } else {
+            errorMessage.style.display = "none"; // Hide error if fixed
         }
     });
 });
