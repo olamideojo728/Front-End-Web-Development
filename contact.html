@@ -24,6 +24,7 @@
 
   <section>
     <h2>Get in Touch</h2>
+    <img src="images/contact-banner.jpg" alt="Person using a laptop to contact us" />
     <form id="contactForm">
       <label for="firstName">First Name:</label><br />
       <input type="text" id="firstName" name="firstName" required /><br />
@@ -55,20 +56,15 @@
   </footer>
   <script>
 document.addEventListener("DOMContentLoaded", function () {
-    const form = document.getElementById("contactForm");
-    const errorMessage = document.getElementById("error-message");
-
-    form.addEventListener("submit", function (event) {
-        const email = document.getElementById("email").value;
-        const confirmEmail = document.getElementById("confirmEmail").value;
-
-        if (email !== confirmEmail) {
-            event.preventDefault(); // Stop form submission
-            errorMessage.style.display = "block"; // Show error message
-        } else {
-            errorMessage.style.display = "none"; // Hide error if fixed
-        }
-    });
+  const form = document.getElementById("contactForm");
+  form.addEventListener("submit", function (event) {
+    const email = document.getElementById("email").value;
+    const confirmEmail = document.getElementById("confirmEmail").value;
+    if (email !== confirmEmail) {
+      event.preventDefault();
+      alert("The email addresses do not match. Please try again.");
+    }
+  });
 });
 </script>
 </body>
