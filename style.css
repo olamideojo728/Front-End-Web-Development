@@ -104,6 +104,23 @@ table, th, td {
   border: 1px solid #ccc;
 }
 
+.absolute-box {
+  position: absolute;
+  top: 40px;
+  right: 20px;
+  background-color: #eee;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.quote {
+  position: relative;
+  left: 15px;
+  padding: 8px;
+  border-left: 3px solid darkgray;
+  background-color: #f9f9f9;
+}
+
 th, td {
   padding: 8px;
   text-align: left;
